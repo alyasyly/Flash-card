@@ -1,40 +1,23 @@
-<div align="center">
+# Flashy - French Flashcard Learning App 🇫🇷🇬🇧
 
-  # 🇫🇷 Flashy — Smart French Flashcards 🇬🇧
-
-  **Learn French vocabulary quickly and efficiently with this smart Python tool!**
-
-  [![Python](https://img.shields.io/badge/Python-3.8%2B-blue?style=for-the-badge&logo=python)](https://www.python.org/)
-  [![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge&logo=pandas)](https://pandas.pydata.org/)
-  [![Tkinter](https://img.shields.io/badge/Tkinter-GUI-FF6F00?style=for-the-badge)](https://docs.python.org/3/library/tkinter.html)
-  [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
-
-  <br />
-
-  <img src="images/card_front.png" alt="Flashy Front Card" width="380"/>
-  &nbsp;&nbsp;
-  <img src="images/card_back.png" alt="Flashy Back Card" width="380"/>
-
-</div>
+A desktop application built with Python and Tkinter designed to help users efficiently memorize French vocabulary using a digital flashcard system with spaced repetition mechanics.
 
 ---
 
-## 🎯 About The Project
+## 🌟 Features
 
-**Flashy** is a desktop application built with Python and **Tkinter** that uses focused learning concepts to help you memorize French vocabulary alongside their English translations.
-
-When you know a word, simply click the 🟢 **Check (Right)** button. The app intelligently removes that word from your future study sessions and saves your progress in a newly generated CSV file (`words_to_learn.csv`), ensuring you don't waste time on words you have already mastered!
+* **Interactive Flashcards:** Displays French words on the front and automatically flips after 3 seconds to reveal the English translation.
+* **Progress Tracking:** Automatically tracks learned words and saves progress so you can pick up right where you left off.
+* **Dynamic CSV Management:** Uses `pandas` to manage word lists and update remaining words (`words_to_learn.csv`).
+* **Clean GUI:** Built with Tkinter, featuring custom buttons and canvas graphics for an intuitive user experience.
 
 ---
 
-## ✨ Key Features
+## 🛠️ Built With
 
-- ⏱️ **Auto-Flip:** After 3 seconds, the card automatically flips to reveal the English translation.
-- 💾 **Smart Progress Tracking:** Learned words are saved and will not reappear in your next run of the application.
-- 🛡️ **Robust Error Handling:** 
-  - Automatically loads the original word list if your progress file is missing.
-  - Gracefully handles empty databases or completion of all words without crashing (No `IndexError`!).
-- 🎨 **Modern UI:** Features a custom `#B1DDC6` background, highly readable fonts, and clean graphic icons.
+* **Python 3.x**
+* **Tkinter** (GUI Framework)
+* **Pandas** (Data Manipulation & CSV Handling)
 
 ---
 
@@ -42,13 +25,55 @@ When you know a word, simply click the 🟢 **Check (Right)** button. The app in
 
 ```text
 flashy/
-├── main.py                  # Main Python application source code
-├── README.md                # Complete project documentation
+│
+├── main.py                 # Main application script
 ├── data/
-│   ├── french_words.csv     # Original database of common French words
-│   └── words_to_learn.csv   # User progress file (auto-generated)
+│   ├── french_words.csv    # Original dataset of French-English words
+│   └── words_to_learn.csv  # Dynamic progress file (generated automatically)
 └── images/
-    ├── card_front.png       # Front of the card (French)
-    ├── card_back.png        # Back of the card (English)
-    ├── right.png            # Checkmark button (I know it)
-    └── wrong.png            # Cross button (I don't know it)
+    ├── card_front.png      # Front background of the flashcard
+    ├── card_back.png       # Back background of the flashcard
+    ├── right.png           # Check button icon (known word)
+    └── wrong.png           # Cross button icon (unknown word)
+```
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+Make sure you have Python installed along with the `pandas` library. If you don't have pandas installed, you can install it via pip:
+
+```bash
+pip install pandas
+```
+
+### Installation & Running
+
+1. Clone this repository or download the source code:
+   ```bash
+   git clone https://github.com/your-username/flashy-flashcard-app.git
+   cd flashy-flashcard-app
+   ```
+2. Ensure your directory contains the `data/` and `images/` folders with the required assets.
+3. Run the application:
+   ```bash
+   python main.py
+   ```
+
+---
+
+## 💡 How to Use
+
+1. Launch the app. A French word will appear on the card.
+2. Try to recall the English translation before the 3-second timer runs out (the card will flip automatically to show the answer).
+3. Click the **Check (✔)** button if you know the word (it will be removed from your active learning queue).
+4. Click the **Cross (❌)** button if you don't know it (it will remain in rotation for future sessions).
+5. Once all words are mastered, a congratulatory message will appear!
+
+---
+
+## 📄 License
+
+This project is open-source and available under the [MIT License](LICENSE).
