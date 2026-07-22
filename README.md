@@ -73,7 +73,3 @@ pip install pandas
 5. Once all words are mastered, a congratulatory message will appear!
 
 ---
-
-## 📄 License
-
-This project is open-source and available under the [MIT License](LICENSE).
